@@ -9,7 +9,7 @@ FrpDeck 是面向 NAS 的 frp 图形化管理面板，支持通用 Docker / Comp
 - [官网](https://frpdeck.playsong.cn/)
 - [问题反馈](https://github.com/songdone/FrpDeck-Release/issues)
 
-当前版本记录：**1.8.7**。
+当前版本记录：**1.8.8**。
 
 [购买后激活与授权恢复](docs/activation-service-progress.md)：兑换重试、升级和换机说明。
 
@@ -17,13 +17,23 @@ FrpDeck 是面向 NAS 的 frp 图形化管理面板，支持通用 Docker / Comp
 
 ## 安装入口
 
-- [Docker / Compose 安装、首次登录、完整备份与更新](docs/INSTALL.md)：使用 `registry-1.docker.io/666uos/frpdeck:latest`，也可固定为 `:1.8.7`；默认面板端口 `15566:5000`，数据持久化到 `/data`。
+- [Docker / Compose 安装、首次登录、完整备份与更新](docs/INSTALL.md)：使用 `registry-1.docker.io/666uos/frpdeck:latest`，也可固定为 `:1.8.8`；默认面板端口 `15566:5000`，数据持久化到 `/data`。
 - [官网从零部署教程](https://frpdeck.playsong.cn/guide.html)：包含服务器、frps、Lucky、线路和服务配置。
 - 飞牛应用中心：搜索 FrpDeck。官网与本仓库不提供独立 FPK 下载。
 
-通用 Docker / Compose 部署不提供 60 天体验；飞牛应用中心安装可领取 60 天专业版体验。体验到期固定一条保留线路运行，其余停用并保留配置，基础版不可切换，原永久授权不受影响。官网和 GitHub 的版本记录不代表所有渠道已经同步更新。
+通用 Docker / Compose 部署不提供体验；飞牛应用中心安装可领取专业版体验。体验到期固定一条保留线路运行，其余停用并保留配置，基础版不可切换，原永久授权不受影响。官网和 GitHub 的版本记录不代表所有渠道已经同步更新。
 
 更新前请停止主程序并备份完整数据目录及部署配置；仅导出配置不能替代完整备份。Docker 用户拉取新镜像后需重建原容器，保留原数据、参数和 Docker 环境。
+
+## 1.8.8 更新
+
+- 新增「迁移包」：换机时把账号、密钥、线路服务与历史一起导出和导入，新面板导入后直接接管。
+- 导出配置可选类别，可只带配置，或连账号、密钥与历史一起导出。
+- 服务高级选项补齐：限速、健康检查、访问认证、点对点隧道与多机负载均衡。
+- 支持 frp 原生 HTTP/HTTPS 自定义域名，以及只接受 HTTPS 的内网后端。
+- 修复下拉框重复箭头，保留数据升级即可。
+
+[查看完整更新说明](docs/release-1.8.8.md)
 
 ## 1.8.7 更新
 
